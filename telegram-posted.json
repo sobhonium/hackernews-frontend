@@ -1916,7 +1916,18 @@
     50648253,
     50674452,
     50677091,
-    50644301
+    50644301,
+    50684400,
+    50682659,
+    50681616,
+    50641990,
+    50682381,
+    50681509,
+    50683972,
+    50683565,
+    50659844,
+    50636799,
+    50651289
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -3802,6 +3813,17 @@
     "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard",
     "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
     "https://scriptor-pro.github.io/luciole-mono",
-    "https://how-old-pinball-machines-work.mattmakai.com/"
+    "https://how-old-pinball-machines-work.mattmakai.com/",
+    "https://attentionshoppers.net/",
+    "https://github.com/pocketbase/pocketbase/issues/7872",
+    "https://tinysfo.com/",
+    "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "https://blog.jsbarretto.com/post/understanding",
+    "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "https://adamgreenough.net/blog/wordpress-php-versions",
+    "https://remy.wang/blog/lua-ql.html",
+    "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+    "https://arxiv.org/abs/2611.00301",
+    "https://gee.cs.oswego.edu/dl/html/malloc.html"
   ]
 }
