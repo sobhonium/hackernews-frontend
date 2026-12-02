@@ -1969,7 +1969,22 @@
     50699609,
     50704063,
     50705876,
-    50686625
+    50686625,
+    50726701,
+    50718402,
+    50724017,
+    50724771,
+    50724381,
+    50690049,
+    50698717,
+    50726147,
+    50720734,
+    50717444,
+    50718594,
+    50719485,
+    50716305,
+    50721509,
+    50721507
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -3908,6 +3923,21 @@
     "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
     "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-    "https://chen.cat/prolog/railcube"
+    "https://chen.cat/prolog/railcube",
+    "https://deepmind.google/models/gemma/cellgemma",
+    "https://aboutamazon.com/amazon-ergo",
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "https://openmono.com/",
+    "https://nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+    "https://adventofcode.com/",
+    "https://antonz.org/hn-dark-mode",
+    "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "https://astral.sh/blog/ty-1.0",
+    "https://quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+    "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "https://argmin.net/p/cryptopocalypse",
+    "https://microcontroland.org/en/projet.html",
+    "https://onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript"
   ]
 }
