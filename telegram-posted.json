@@ -1999,7 +1999,21 @@
     50745210,
     50745275,
     50734452,
-    50711763
+    50711763,
+    50758376,
+    50758542,
+    50756729,
+    50757548,
+    50754860,
+    50748168,
+    50749139,
+    50757517,
+    50756380,
+    50751970,
+    50755448,
+    50750276,
+    50757204,
+    50747624
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -3968,6 +3982,20 @@
     "https://ruxytrace.com/research/thought-transfer",
     "https://wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
     "https://words.filippo.io/nsa-advisory",
-    "https://htmhell.dev/adventcalendar/2026/1"
+    "https://htmhell.dev/adventcalendar/2026/1",
+    "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "https://timdbg.com/posts/dbgos-actor-model",
+    "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+    "https://tornikeo.com/avoiding-embarrassment",
+    "https://drawsolve.com/blog/building-with-ai",
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "https://superlogical.com/updates/rex-available-to-everyone",
+    "https://noemamag.com/intellectual-debt-after-generative-ai",
+    "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://tailscale.com/blog/pqc-key-exchange",
+    "https://bexx.io/post/future-of-software-is-open-source",
+    "https://github.com/MiniMax-AI/MiniMax-M4"
   ]
 }
