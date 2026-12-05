@@ -2027,7 +2027,22 @@
     50764475,
     50764364,
     50748207,
-    50764602
+    50764602,
+    50775641,
+    50776787,
+    50772977,
+    50774578,
+    50770970,
+    50773224,
+    50773867,
+    50772881,
+    50773827,
+    50775795,
+    50734463,
+    50773386,
+    50773105,
+    50775540,
+    50772972
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4024,6 +4039,21 @@
     "https://spectrum.ieee.org/anthropic-ipo-security",
     "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum",
     "https://kitsonkelly.com/posts/demise-of-deno",
-    "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation"
+    "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation",
+    "https://anthropic.com/news/joint-statement-cryptography",
+    "https://dreamstation.systems/personal/dkimdebian.html",
+    "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "https://mistral.ai/products/vibe",
+    "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "https://github.com/eslint/eslint/discussions/21626",
+    "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "https://vulncheck.com/blog/openemr-under-siege",
+    "https://rlvrbook.com/",
+    "https://int08h.com/post/how-cooked-are-your-keys",
+    "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter",
+    "https://kidger.site/thoughts/just-know-stuff",
+    "https://github.com/openai/mcpfs",
+    "https://eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+    "https://github.com/microtun/microtun-boot"
   ]
 }
