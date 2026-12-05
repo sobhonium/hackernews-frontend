@@ -2013,7 +2013,21 @@
     50755448,
     50750276,
     50757204,
-    50747624
+    50747624,
+    50768834,
+    50769342,
+    50762585,
+    50769052,
+    50769304,
+    50767789,
+    50767519,
+    50762368,
+    50764235,
+    50770294,
+    50764475,
+    50764364,
+    50748207,
+    50764602
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -3996,6 +4010,20 @@
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "https://tailscale.com/blog/pqc-key-exchange",
     "https://bexx.io/post/future-of-software-is-open-source",
-    "https://github.com/MiniMax-AI/MiniMax-M4"
+    "https://github.com/MiniMax-AI/MiniMax-M4",
+    "https://echo.ls/dots-cwc",
+    "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "https://an.dywa.ng/ecc.html",
+    "https://andonlabs.com/evals/mmm-bench",
+    "https://tinybrowser.ericc.ch/",
+    "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+    "https://cleanyour.tv/",
+    "https://blesswrong.com/",
+    "https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f",
+    "https://spectrum.ieee.org/anthropic-ipo-security",
+    "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum",
+    "https://kitsonkelly.com/posts/demise-of-deno",
+    "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation"
   ]
 }
