@@ -2118,7 +2118,22 @@
     50780575,
     50818230,
     50818260,
-    50814250
+    50814250,
+    50826306,
+    50831338,
+    50829167,
+    50831882,
+    50828982,
+    50828804,
+    50823377,
+    50827147,
+    50829443,
+    50826766,
+    50827884,
+    50828344,
+    50826406,
+    50831784,
+    50825254
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4201,6 +4216,21 @@
     "https://fragcoord.xyz/t/tf1bv2g5",
     "https://essenceia.github.io/projects/expresso",
     "https://daemonless.io/",
-    "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
+    "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability",
+    "https://soghoian.net/blog/internet-needs-new-locks",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "https://olo-desktop.com/",
+    "https://fortiguard.com/psirt/FG-IR-26-290",
+    "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+    "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "https://weightspacelabs.ai/theta",
+    "https://zed.dev/blog/gpui-own-repository",
+    "https://claude.com/resources/articles/explore-artifacts",
+    "https://twitter.com/i/trending/2130681329087906197",
+    "https://theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "https://mushroom-appreciation.com/mycoheterotrophic-plants.html",
+    "https://elm-lang.org/news/proofs-for-free",
+    "https://canaryfile.com/",
+    "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
   ]
 }
