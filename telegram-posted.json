@@ -2148,7 +2148,22 @@
     50843876,
     50843120,
     50848651,
-    50821619
+    50821619,
+    50857431,
+    50860580,
+    50859578,
+    50838363,
+    50859662,
+    50857365,
+    50861500,
+    50859459,
+    50859326,
+    50861666,
+    50860741,
+    50852427,
+    50861843,
+    50856699,
+    50855968
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4261,6 +4276,21 @@
     "https://robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
     "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
     "https://seg6.space/underlay",
-    "https://latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html"
+    "https://latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "https://portablemarkdown.com/",
+    "https://simedw.com/2026/12/10/skiva-retro-console",
+    "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "https://jank-lang.org/blog/2026-12-11-clojurenative",
+    "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do",
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "https://eraofai.org/",
+    "https://developers.googleblog.com/whats-new-in-tensorflow-222",
+    "https://cryptography-letter.ai/",
+    "https://blue-continuum.com/the-invention-of-immortality",
+    "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "https://arxiv.org/abs/2509.24372"
   ]
 }
