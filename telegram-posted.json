@@ -2163,7 +2163,22 @@
     50852427,
     50861843,
     50856699,
-    50855968
+    50855968,
+    50870018,
+    50870672,
+    50867875,
+    50871717,
+    50871407,
+    50867196,
+    50869674,
+    50869171,
+    50867581,
+    50861722,
+    50867211,
+    50825662,
+    50870327,
+    50796581,
+    50865757
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4291,6 +4306,20 @@
     "https://cryptography-letter.ai/",
     "https://blue-continuum.com/the-invention-of-immortality",
     "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-    "https://arxiv.org/abs/2509.24372"
+    "https://arxiv.org/abs/2509.24372",
+    "https://science.caseyhandmer.com/alzheimers",
+    "https://math.mit.edu/~drew/erh",
+    "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors",
+    "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+    "https://github.com/McFredward/TableTop-Beamer",
+    "https://tunbury.org/2026/12/02/zinc-fpga",
+    "https://pet-the-cat.pages.dev/",
+    "https://openwall.com/lists/oss-security/2026/12/12/5",
+    "https://bbc.co.uk/news/articles/cw62p1pevy79o",
+    "https://home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2",
+    "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is",
+    "https://github.com/jthwho/bmds",
+    "https://jakobmaier.at/posts/3-inch-toothpick-drone"
   ]
 }
