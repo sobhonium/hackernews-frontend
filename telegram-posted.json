@@ -2178,7 +2178,22 @@
     50825662,
     50870327,
     50796581,
-    50865757
+    50865757,
+    50883369,
+    50882876,
+    50880229,
+    50880426,
+    50883499,
+    50883757,
+    50851402,
+    50881180,
+    50839932,
+    50876802,
+    50872748,
+    50883325,
+    50879762,
+    50883376,
+    50876124
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4320,6 +4335,19 @@
     "https://home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2",
     "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is",
     "https://github.com/jthwho/bmds",
-    "https://jakobmaier.at/posts/3-inch-toothpick-drone"
+    "https://jakobmaier.at/posts/3-inch-toothpick-drone",
+    "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "https://vurt.org/articles/leaving-canonical",
+    "https://gravitylinux.org/blog/m4-release",
+    "https://colo.to/vtv.html",
+    "https://quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801",
+    "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages",
+    "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "https://thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+    "https://free.law/justice-initiatives/litigant-portal",
+    "https://stass.github.io/webcadr",
+    "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network",
+    "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts"
   ]
 }
