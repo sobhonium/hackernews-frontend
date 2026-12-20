@@ -2308,7 +2308,21 @@
     50920154,
     50919853,
     50923654,
-    50961089
+    50961089,
+    50971112,
+    50972693,
+    50968353,
+    50972208,
+    50965110,
+    50955613,
+    50961166,
+    50951469,
+    50945868,
+    50958100,
+    50969462,
+    50967977,
+    50965782,
+    50972351
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4572,6 +4586,19 @@
     "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000",
     "https://mylesmarino.com/posts/ibm",
     "https://johnlian.net/posts/wingdex",
-    "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh"
+    "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "https://daniellitt.com/research-preview",
+    "https://alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "https://quin.fyi/posts/what-code-looks-like.html",
+    "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "https://theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "https://github.com/marcoarment/flame",
+    "https://discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+    "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "http://righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "https://theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
   ]
 }
