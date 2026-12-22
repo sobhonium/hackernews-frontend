@@ -2377,7 +2377,21 @@
     50999318,
     51000903,
     51000025,
-    50982424
+    50982424,
+    51008586,
+    51010508,
+    51006911,
+    51002442,
+    51006486,
+    51005157,
+    51009951,
+    51010736,
+    50975459,
+    51009012,
+    51006467,
+    51008514,
+    51009503,
+    51002896
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4705,6 +4719,19 @@
     "https://sparcero.com/apis/eu-uk-exchanges",
     "https://github.com/apple/container",
     "https://mesmer.tools/free-tools/tts-generator",
-    "https://github.com/vjeux/slean"
+    "https://github.com/vjeux/slean",
+    "https://mistral.ai/news/mistral-discovery",
+    "https://garygitton.com/notes/rattle-lineage-audit",
+    "https://intechopen.com/chapters/1241764",
+    "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "https://aurorasilicon.org/",
+    "https://developer.bosch-homecomfortgroup.com/",
+    "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "https://japannews.yomiuri.co.jp/business/companies/20261211-363556",
+    "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
+    "https://w3.org/blog/2026/security-incident-of-19-20-december-2026",
+    "https://lwn.net/Articles/1115634",
+    "https://semblense.ricobeck.de/",
+    "https://gradiated.com/library/train-your-own-decision-model"
   ]
 }
