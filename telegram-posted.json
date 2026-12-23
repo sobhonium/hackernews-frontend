@@ -2391,7 +2391,20 @@
     51006467,
     51008514,
     51009503,
-    51002896
+    51002896,
+    51012156,
+    51008888,
+    51012951,
+    51016411,
+    51014479,
+    50998293,
+    51017091,
+    51016173,
+    51012173,
+    51016887,
+    51013015,
+    51015197,
+    51008021
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4732,6 +4745,16 @@
     "https://w3.org/blog/2026/security-incident-of-19-20-december-2026",
     "https://lwn.net/Articles/1115634",
     "https://semblense.ricobeck.de/",
-    "https://gradiated.com/library/train-your-own-decision-model"
+    "https://gradiated.com/library/train-your-own-decision-model",
+    "https://space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "https://openrouter.ai/blog/announcements/verified-zdr",
+    "https://mistral.ai/pricing",
+    "https://eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "https://nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "https://themarginalian.org/2026/12/20/annabel-olson-usgs",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+    "https://github.com/xyproto/tinyhat",
+    "https://github.com/anomalyco/blood",
+    "https://tellviolet.com/"
   ]
 }
