@@ -2419,7 +2419,19 @@
     51022222,
     51019176,
     51020354,
-    51003493
+    51003493,
+    51032133,
+    50999769,
+    51010247,
+    51030873,
+    51030851,
+    51030446,
+    51029028,
+    51028780,
+    51028154,
+    51031812,
+    51028871,
+    51028083
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -4782,6 +4794,17 @@
     "https://bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
     "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
     "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-    "https://repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685"
+    "https://repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "https://fastcompany.com/91648185/palmpilot-apps",
+    "https://micjm.com/blog/opus-5.6-most-condescending",
+    "https://devin.ai/blog/neon-vs-opus",
+    "https://lithowar.com/stand-with-asml",
+    "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "https://pagedout.institute/download/PagedOut_010.pdf",
+    "http://righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "https://hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men",
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
   ]
 }
