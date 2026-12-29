@@ -2555,7 +2555,22 @@
     51071582,
     51095312,
     51097527,
-    51069475
+    51069475,
+    51104011,
+    51106419,
+    51105330,
+    51102198,
+    51106023,
+    51108402,
+    51107070,
+    51104266,
+    51107845,
+    51102377,
+    51104148,
+    51101836,
+    51108037,
+    51105800,
+    51063549
   ],
   "urls": [
     "https://rheinmetall.github.io/onboardapi-documentation/9.10.0/index.html",
@@ -5042,6 +5057,21 @@
     "https://yespress.io/netbsd",
     "https://stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
     "https://openuncensored.com/",
-    "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+    "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "https://380kv.eu/",
+    "https://github.com/simeronAI/marlin",
+    "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "https://sbcl.org/news.html",
+    "https://github.com/kpdyer/dualcoll",
+    "https://kantiai.com/",
+    "https://osano.ai/words/anthropic-is-evil",
+    "https://github.com/constantterm/gln",
+    "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "https://arxiv.org/abs/2609.16720",
+    "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD",
+    "https://thinkingmachines.ai/blog/taming-reward-seeking"
   ]
 }
